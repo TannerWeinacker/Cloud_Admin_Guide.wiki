@@ -1,8 +1,8 @@
 # How to access the SandBox
-First you will want to go to [https://awsacademy.instructure.com/courses/25092/modules/items/2065013](Canvas Course Link)
+First you will want to go to [Canvas Course Link](https://awsacademy.instructure.com/courses/25092/modules/items/2065013)
 This is the canvas link to the console  
 Once there you can Start the Lab and Click AWS  
-If the Lab is up and running, go to this link [https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1#](AWS Console)
+If the Lab is up and running, go to this link [AWS Console](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1#)
 ### Create an EC2 Instance
 Select Launch Instance  
 ![image](https://user-images.githubusercontent.com/70591825/187299805-aee59952-f23b-4c26-8e1b-fb9e4447ee16.png)  
