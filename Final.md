@@ -1,3 +1,5 @@
 [[ Create a VPC]]  
 [[ Creating a security group]]  
 [[ Managing your routing table ]]  
+[[ Creating a LAMP stack in an AWS instance]]
+[[ Creating a WordPress site]]
