@@ -71,6 +71,13 @@ We will connect an Internet Gateway to the public subnet for this example.
 ![image](https://user-images.githubusercontent.com/70591825/201547157-fe4f5b66-98a8-4d2b-800c-f46eca1386d9.png)  
 As you can see the new route has been created.  
 
+## Create a NAT Gateway
+![image](https://user-images.githubusercontent.com/70591825/206947065-534a93d3-ca8c-49eb-ad6b-fb38c6c22502.png)  
+![image](https://user-images.githubusercontent.com/70591825/206947086-9a117ea3-cf61-41ae-a212-2d37bbdbce7b.png)  
+![image](https://user-images.githubusercontent.com/70591825/206947200-03aa95cb-0b9f-441a-ae9c-443a5fcd5c33.png)
+
+
+
 
 
 
