@@ -30,6 +30,19 @@ In this section, you can select a specific tag or property of resources. For thi
 
 
 # Creating Alarms
+1. Go to your Amazon EC2 console 
+2. In the navigation pane, choose Instances.
+3. Select the instance and choose Actions, Monitoring and Troubleshoot, Manage CloudWatch alarms. 
+![image](https://user-images.githubusercontent.com/70591825/207987952-6d4225ef-ca7e-4d70-8c95-3928925ad4b9.png)    
+4. On the Manage CloudWatch alarms detail page, under Add or edit alarm, select Create a new alarm.
+![image](https://user-images.githubusercontent.com/70591825/207988069-3110e3b9-deb4-478e-a0a9-2bbd9d3c3430.png)    
+5. Toggle off the Alarm Notification and ALarm action for the final but these are useful for either sending a mesage if an alarm is triggered or to take an action if an alarm is triggered  
+![image](https://user-images.githubusercontent.com/70591825/207988172-0cf84aef-38c2-4953-9f5e-8226f4e44781.png)  
+6. Set an Alarm Threshold to determine when an alarm should go off
+![image](https://user-images.githubusercontent.com/70591825/207988333-ed794402-1a24-4a8c-bddf-bce49228740f.png)
+7. Create the alarm
+![image](https://user-images.githubusercontent.com/70591825/207988458-3997c69e-7698-4ee4-9583-9a893d9cbaaf.png)
+8. View alarms
 
 
 
